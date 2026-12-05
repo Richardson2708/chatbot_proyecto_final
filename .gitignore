@@ -1,0 +1,13 @@
+.venv/
+.venv311/
+__pycache__/
+*.py[cod]
+instancia/
+datos/
+bitacora_extraida/
+.streamlit/secrets.toml
+.env
+*.sqlite3
+*.db
+*.log
+resnet50_ttn.pth
