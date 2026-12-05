@@ -1,0 +1,81 @@
+[
+  {
+    "consulta": "TTT SF3 del 4 de noviembre de 2026",
+    "campos": {
+      "intencion": "kpi",
+      "kpis": [
+        "TTT"
+      ],
+      "severidad": "SF3",
+      "inicio": "2026-11-04T00:00:00",
+      "fin_exclusivo": "2026-11-05T00:00:00"
+    },
+    "esperado": {
+      "estado": "ok",
+      "porcentajes": {
+        "TTT": 96.46
+      },
+      "objetivos": [
+        98
+      ],
+      "total_csv": 113,
+      "csv_consistente": true,
+      "folios_csv": {
+        "TTT:261104-001": "Cumple"
+      }
+    }
+  },
+  {
+    "consulta": "TTC del 4 al 10 de noviembre de 2026",
+    "campos": {
+      "kpis": [
+        "TTC"
+      ],
+      "inicio": "2026-11-04T00:00:00",
+      "fin_exclusivo": "2026-11-11T00:00:00"
+    }
+  },
+  {
+    "consulta": "261104-006",
+    "campos": {
+      "folio": "261104-006",
+      "kpis": [
+        "TTT",
+        "TTC",
+        "TTN"
+      ]
+    },
+    "esperado": {
+      "estado": "ok",
+      "ruta": "kpis_folio",
+      "estatus_folio": "Folio Cerrado"
+    }
+  },
+  {
+    "consulta": "TTN 261104-006",
+    "campos": {
+      "intencion": "calculo_ttn_imagen",
+      "folio": "261104-006",
+      "kpis": [
+        "TTN"
+      ]
+    },
+    "esperado": {
+      "estado": "ok",
+      "sla_csv": "Dentro de SLA",
+      "minutos_ttn": 7.08,
+      "sla_visual": "Dentro de SLA"
+    }
+  },
+  {
+    "consulta": "TTN del folio",
+    "campos": {
+      "intencion": "calculo_ttn_imagen",
+      "folio": null
+    },
+    "esperado": {
+      "estado": "clarification",
+      "ruta": "ttn_individual"
+    }
+  }
+]

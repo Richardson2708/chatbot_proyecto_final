@@ -1,0 +1,14 @@
+[
+  {
+    "frase": "¿Qué situación administrativa conserva actualmente el ticket 261104-006?",
+    "intencion": "estatus"
+  },
+  {
+    "frase": "Quisiera revisar los indicadores de notificación del intervalo del ocho al catorce de noviembre.",
+    "intencion": "kpi"
+  },
+  {
+    "frase": "Oriéntame sobre los comandos que admite este asistente del NOC.",
+    "intencion": "ayuda"
+  }
+]

@@ -1,0 +1,14 @@
+Flask
+Werkzeug
+streamlit>=1.67
+pandas
+plotly
+requests
+nltk
+pillow
+pytesseract
+torch
+torchvision
+scikit-learn
+matplotlib
+seaborn
